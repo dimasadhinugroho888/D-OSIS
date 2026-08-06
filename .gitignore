@@ -1,0 +1,25 @@
+# Konfigurasi lokal / environment
+.env
+*.local
+
+# Folder upload (file user) - pertahankan .htaccess
+uploads/*
+!uploads/.htaccess
+
+# Log
+*.log
+logs/
+
+# Temporary
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Database dump sementara
+*.sql.bak

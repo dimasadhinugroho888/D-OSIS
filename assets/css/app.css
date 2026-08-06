@@ -1,0 +1,123 @@
+/* ============================================
+   D-OSIS - Custom Styles
+   ============================================ */
+
+/* ---------- Base ---------- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- Scrollbar ---------- */
+.dosis-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+.dosis-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+.dosis-scrollbar::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 9999px;
+}
+.dosis-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar-link {
+    color: #4b5563;
+}
+.sidebar-link:hover {
+    background: #f3f4f6;
+    color: #dc2626;
+}
+.sidebar-link.active {
+    background: #dc2626;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.25);
+}
+.sidebar-link.active i {
+    color: #ffffff;
+}
+.sidebar-link i {
+    color: #9ca3af;
+}
+.sidebar-link:hover i {
+    color: #dc2626;
+}
+
+/* ---------- Badge ---------- */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.2rem 0.625rem;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    white-space: nowrap;
+    border: 1px solid transparent;
+}
+
+/* ---------- Tabel ---------- */
+.table-hover tbody tr:hover {
+    background: #fafafa;
+}
+
+/* ---------- Input ---------- */
+input[type="date"], input[type="time"] {
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+/* ---------- Animasi ---------- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.animate-fade-in-up {
+    animation: fadeInUp 0.35s ease-out both;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.animate-fade-in {
+    animation: fadeIn 0.3s ease-out both;
+}
+
+/* ---------- Line clamp ---------- */
+.line-clamp-1 {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* ---------- Dropdown ---------- */
+.dropdown-open {
+    display: block !important;
+}
+
+/* ---------- Sticky table header ---------- */
+.sticky-col {
+    position: sticky;
+}
